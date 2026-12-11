@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Czekinah Tolentino: copywriter for 7+ years, direct response copywriter and quality lead at Amare Group, data engineer in training. A cat walks you through the trail: six stops, a few side quests, two render modes.">
+<meta name="description" content="Czekinah Tolentino: copywriter for 8+ years, direct response copywriter and quality lead at Amare Group, AWS Certified Cloud Practitioner and Databricks Certified Data Engineer Associate. A cat walks you through the trail: six stops, a few side quests, two render modes.">
 <meta property="og:title" content="Czekinah's Purr-folio">
 <meta property="og:description" content="One life, two render modes. Six stops from a weather newsroom to data pipelines, with side quests.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128049;</text></svg>">
@@ -588,6 +588,18 @@ html{scroll-behavior:smooth;}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 .stop,#inventory,#catalytics,#term-sec,#play,#end{scroll-margin-top:60px;}
 .proj h3{overflow-wrap:anywhere;}
+
+/* ============ lofi player ============ */
+#lofiBtn{cursor:pointer;display:inline-flex;align-items:center;gap:7px;border:3px solid var(--ink);background:var(--card);color:var(--ink);font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;box-shadow:3px 3px 0 var(--card-shadow);}
+body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accent);box-shadow:none;border-radius:8px;}
+#lofiBtn:hover{transform:translate(-1px,-1px);}
+#lofiBtn .eq{display:inline-flex;align-items:flex-end;gap:2px;height:10px;}
+#lofiBtn .eq i{display:block;width:2px;height:3px;background:currentColor;border-radius:1px;}
+#lofiBtn[aria-pressed="true"] .eq i{animation:lofiEq .9s ease-in-out infinite alternate;}
+#lofiBtn[aria-pressed="true"] .eq i:nth-child(2){animation-delay:.3s;}
+#lofiBtn[aria-pressed="true"] .eq i:nth-child(3){animation-delay:.6s;}
+@keyframes lofiEq{from{height:3px;}to{height:10px;}}
+@media (prefers-reduced-motion:reduce){#lofiBtn .eq i{animation:none !important;height:6px !important;}}
 </style>
 
 </head>
@@ -663,6 +675,7 @@ html{scroll-behavior:smooth;}
   </button>
   <span id="toggle-label">creative</span>
   <button id="recruiterBtn" type="button" aria-haspopup="dialog" aria-controls="rmodal">recruiter mode</button>
+  <button id="lofiBtn" type="button" aria-pressed="false" aria-label="Play lofi music while you read"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="lofiLbl">lofi: off</span></button>
 </div>
 
 <header class="hero wrap" id="top">
@@ -674,13 +687,13 @@ html{scroll-behavior:smooth;}
       <h1 class="w-only">Czekinah writes<span class="dot">.</span></h1>
       <h1 class="d-only" aria-label="SELECT * FROM czekinah;"><span id="typed">SELECT * FROM czekinah;</span><span class="type-caret" aria-hidden="true"></span></h1>
 
-      <p class="hero-tag w-only">Seven years of ads, scripts and landing pages for Filipino brands. Now I am learning to build the <span class="hl">pipelines behind the numbers</span> I used to chase. This page is the trail. Scroll and the cat walks it with you.</p>
-      <p class="hero-tag d-only">Copywriter by trade, data engineer in training. Seven years of <span class="hl">messy real-world inputs</span>. Now learning the systems that clean them. Scroll, and the cat walks the trail with you.</p>
+      <p class="hero-tag w-only">Copywriter for eight years. Certified data engineer since this year. I write ads that sell for Filipino brands, and now I can build the <span class="hl">pipelines behind the numbers</span> too. This page is my journal of how I got here. Scroll, and the cat walks it with you.</p>
+      <p class="hero-tag d-only">Copywriter by trade, certified data engineer by plot twist. Eight years of <span class="hl">messy real-world inputs</span>. Now building the systems that clean them. Scroll, and the cat walks the trail with you.</p>
 
       <div class="now-strip" aria-label="Right now">
         <span><b>@AMARE GROUP</b> direct response copywriter &amp; quality lead</span>
-        <span><b>@FTW FOUNDATION</b> data engineering scholar, batch 12</span>
-        <span><b>@AWS RE/START</b> cloud scholar, batch 29</span>
+        <span><b>@DATABRICKS</b> certified data engineer associate</span>
+        <span><b>@AWS</b> certified cloud practitioner</span>
         <span>prev <b>@STRAKER</b> <b>@OGILVY</b> <b>@XIKLAB</b></span>
       </div>
 
@@ -797,7 +810,7 @@ html{scroll-behavior:smooth;}
   <h2 class="d-only">origin/ (intern, panahon_tv)</h2>
   <div class="stop-grid">
     <div>
-      <p class="lead">I started inside PAGASA, at Panahon TV, as a production intern. I pitched a segment called Calamitips, small disaster tips people could actually use. I wrote about jeepney modernization and what it would cost the drivers and the commuters. I helped make Pasan, a documentary on mental health that got a film festival nomination. Four months, and I learned the thing I still work by: write fast, for people who are busy, about things that matter to them.</p>
+      <p class="lead">My first newsroom was inside PAGASA, at Panahon TV. I was a production intern for four months. I pitched Calamitips, a segment of small disaster tips people could actually use. I wrote about jeepney modernization and who pays for it. I helped make Pasan, a mental health documentary that got a film festival nomination. The lesson I still work by: write fast, keep it clear, and write for people who are busy.</p>
       <ul class="facts">
         <li><b>Calamitips</b>, a disaster risk reduction segment I pitched and developed</li>
         <li><b>The E-Jeepney Challenge</b>, an article on PUV modernization and who pays for it</li>
@@ -825,7 +838,7 @@ html{scroll-behavior:smooth;}
     <h2 class="d-only">agency/ (two shops, six years)</h2>
     <div class="stop-grid">
       <div>
-        <p class="lead">Xiklab Digital first, the biggest Filipino digital agency at the time. Pharma, a bank, snacks, real estate. I wrote the RiteMed articles that took ritemed.com.ph to number one for moms in the Philippines, and the Pharex campaigns where sales grew 291% year on year at the peak. Anti-Ngalay, a campaign built on a word every Filipino already uses, got a PANATA nomination for creative effectiveness. Then Ogilvy, where the work went on TV and radio: Biogesic, Neozep Forte, Lady's Choice. I wrote Neozep's first green-score radio ads, and the agency sent me to Young Lions in 2022 and Young Spikes in 2024.</p>
+        <p class="lead">Six years, two agencies. At Xiklab Digital, the biggest Filipino digital agency at the time, I wrote for pharma, a bank, snacks and real estate. My RiteMed articles took ritemed.com.ph to number one for moms in the Philippines. My Pharex campaigns grew sales 291% year on year at the peak. Anti-Ngalay, built on a word every Filipino already says, hit 884% of its reach target and made the PANATA shortlist. Then Ogilvy, where my words went on TV and radio for Biogesic, Neozep Forte and Lady&#39;s Choice. I wrote Neozep&#39;s first green-score radio ads, and Ogilvy sent me to Young Lions in 2022 and Young Spikes in 2024.</p>
         <ul class="facts">
           <li><b>RiteMed "Tamang Alaga"</b>: SEO articles, and radio spiels with Mike Enriquez on DZBB</li>
           <li><b>Pharex portfolio</b>: B Complex, E, Fortiplex, MediCS, Sorexidine, with sales up 291% at the peak</li>
@@ -850,7 +863,7 @@ html{scroll-behavior:smooth;}
     <div class="stat-tile"><span class="num">291%</span><span class="lbl">sales growth on my best campaign</span></div>
     <div class="stat-tile"><span class="num">884%</span><span class="lbl">reach vs. KPI</span></div>
     <div class="stat-tile"><span class="num">#1</span><span class="lbl">Google rankings from search copy</span></div>
-    <div class="stat-tile"><span class="num">7+</span><span class="lbl">years across agencies and B2B SaaS</span></div>
+    <div class="stat-tile"><span class="num">8+</span><span class="lbl">years across agencies and B2B SaaS</span></div>
   </div>
 
   <div class="sql-card d-only">
@@ -865,7 +878,7 @@ html{scroll-behavior:smooth;}
           <tr><td>campaign_sales_growth</td><td class="metric">+291%</td><td>best campaign</td></tr>
           <tr><td>reach_vs_kpi</td><td class="metric">884%</td><td>overdelivered</td></tr>
           <tr><td>google_ranking</td><td class="metric">#1</td><td>search ad copy</td></tr>
-          <tr><td>years_in_advertising</td><td class="metric">7+</td><td>agencies + B2B SaaS</td></tr>
+          <tr><td>years_in_advertising</td><td class="metric">8+</td><td>agencies + B2B SaaS</td></tr>
         </tbody>
       </table>
       <p class="sql-rows">(4 rows) &nbsp;-- proof that I have been optimizing for metrics all along</p>
@@ -916,7 +929,7 @@ html{scroll-behavior:smooth;}
   <h2 class="d-only">saas/ (b2b, ai, 120 languages)</h2>
   <div class="stop-grid">
     <div>
-      <p class="lead">My first B2B job and my first AI one. Straker checks AI translations for big companies in more than 120 languages, and it is an IBM Gold Partner. I owned the words: the website, the emails, the launches for Verify, SwiftBridge AI and AI Dubbing, and the campaign around IBM Think 2026. When the site had to be rebuilt in a week, I wrote it in a week. I also built the team's custom GPTs and Gemini Gems, so first drafts showed up faster and already sounded like us. The editing still needed a person. That person was me.</p>
+      <p class="lead">My first B2B job, and my first AI one. Straker checks AI translations for big companies in more than 120 languages. I owned the words: the website, the emails, the launches for Verify, SwiftBridge AI and AI Dubbing, and the campaign for IBM Think 2026. When the site needed a rebuild in one week, I wrote it in one week. I also built custom GPTs and Gemini Gems so the team&#39;s first drafts came faster and already sounded like us. Someone still had to edit them. That someone was me.</p>
       <ul class="facts">
         <li><b>Web and SEO</b>: pages built in Webflow with the designers in Figma, on-page SEO done by hand</li>
         <li><b>Email</b>: newsletters, promo sequences and nurture flows, with A/B tests on copy and layout</li>
@@ -941,16 +954,18 @@ html{scroll-behavior:smooth;}
     <div class="stop-head"><span class="stop-num">Stop 04</span><span class="stop-year">July 2026 to now &middot; Amare Group Inc.</span></div>
     <span class="eyebrow w-only">you are here</span>
     <span class="eyebrow d-only">$ cat stop_04/now.md</span>
-    <h2 class="w-only">Direct response, in Taglish</h2>
+    <h2 class="w-only">First time leading a team</h2>
     <h2 class="d-only">now/ (direct_response, quality_gate)</h2>
     <div class="stop-grid">
       <div>
-        <p class="lead">Today I am the Direct Response Copywriter and Quality Lead at Amare Group Inc., the e-commerce company behind Zenith and Luxi. I write the ads: hooks, video scripts, landing pages, emails, influencer briefs, mostly in Taglish, sometimes in Bisaya. And I run the quality gate. Every script, page and brief on the team passes my desk before it ships, and when I change something I write down why, tied to the data. Each week I read hook rate, hold rate, CTR and CPA, and the next round of copy changes because of what they say.</p>
+        <p class="lead">I joined Amare Group Inc., the e-commerce company behind Zenith and Luxi, as Direct Response Copywriter and Quality Lead. It is my first time leading a team. I still write every day: hooks, video scripts, landing pages, emails and influencer briefs, mostly in Taglish, sometimes in Bisaya. Now I also review every script, page and brief before it ships, and when I change something, I write down why so my writers can see the reason. Each week we read hook rate, hold rate, CTR and CPA, and the next round of copy changes because of what they say.</p>
         <ul class="facts">
+          <li><b>Lead</b>: a team of writers, plus the offers, pricing and promos behind payday and double-digit sales</li>
           <li><b>Write</b>: ad scripts and hook stacks for UGC, influencer, customer interview and street interview formats, plus the social copy that runs with them</li>
           <li><b>Convert</b>: landing pages for cold traffic, email flows and campaigns in Klaviyo, offer and page tests</li>
           <li><b>Gate</b>: review all team copy before launch, weekly creative reviews, the team's quality standards doc</li>
           <li><b>Read</b>: hook rate, hold rate, CTR, CPA and contribution margin, turned into the next test</li>
+          <li><b>So far</b>: 124% of the email target in my first full month and nearly 3x the concept target, on ₱2M+ in monthly ad spend</li>
         </ul>
         <div class="brand-row">
           <a class="brand" href="https://tryzenith.ph/" target="_blank" rel="noopener"><b>Zenith</b><small>skincare and hair care for Filipino men</small><span class="url">tryzenith.ph</span></a>
@@ -972,32 +987,36 @@ html{scroll-behavior:smooth;}
 </section>
 
 <section id="stop-5" class="stop wrap">
-  <div class="stop-head"><span class="stop-num">Stop 05</span><span class="stop-year">2026 &middot; FTW Foundation, AWS re/Start, DataCamp</span></div>
+  <div class="stop-head"><span class="stop-num">Stop 05</span><span class="stop-year">2026 &middot; FTW Foundation, AWS re/Start, DataCamp, Databricks</span></div>
   <span class="eyebrow w-only">the plot twist</span>
   <span class="eyebrow d-only">$ git log careers/czekinah</span>
   <h2 class="w-only">From paragraphs to pipelines</h2>
-  <h2 class="d-only">schema migration in progress</h2>
+  <h2 class="d-only">schema migration: complete</h2>
   <div class="stop-grid">
     <div>
-      <p class="lead">Every campaign I ever wrote was secretly a system. Audiences, angles, versions, results. I kept asking where the numbers lived, followed them down the funnel into the databases, and liked it there. So in 2026 I started two scholarships at once. FTW Foundation Batch 12, with Accenture, on Saturdays: SQL, data modeling, Databricks, dbt. AWS re/Start Batch 29, through Edukasyon.ph, on Fridays: cloud, Linux, networking. In September I passed the DataCamp Associate Data Engineer exam after 99 courses. Next up is the Databricks Data Engineer Associate exam on October 17, 2026. Same curiosity. Stricter syntax.</p>
+      <p class="lead">Every campaign I wrote was a system underneath: audiences, angles, versions, results. I kept asking where the numbers lived, so I followed them into the databases, and I liked it there. In 2026 I took two scholarships at the same time. FTW Foundation Batch 12, with Accenture, on Saturdays: SQL, data modeling, Databricks and dbt. AWS re/Start Batch 29, through Edukasyon.ph, on Fridays: cloud, Linux and networking. By December I had graduated from both and passed three data and cloud exams. Same curiosity. Stricter syntax.</p>
       <div class="d-only">
         <div class="gitlog"><span class="cm">$ git log --oneline careers/czekinah</span>
-<span class="hash">c3rt1fy</span> <span class="ref">(HEAD -&gt; data-engineering)</span> <span class="msg">feat: DataCamp Associate Data Engineer, certified</span>
+<span class="hash">c10ud99</span> <span class="ref">(HEAD -&gt; data-engineering)</span> <span class="msg">feat: aws cloud practitioner</span>
+<span class="hash">db1ce55</span> <span class="msg">feat: databricks data engineer associate</span>
+<span class="hash">9radd12</span> <span class="msg">merge: graduate FTW Foundation B12 + AWS re/Start B29</span>
+<span class="hash">c3rt1fy</span> <span class="msg">feat: DataCamp Associate Data Engineer, certified</span>
 <span class="hash">5h1pped</span> <span class="msg">ship: road-to-purr-fection, the batch's Databricks reviewer</span>
 <span class="hash">f00dcat</span> <span class="msg">feat: enroll in FTW Foundation B12 + AWS re/Start B29</span>
-<span class="hash">d1r3ct</span> <span class="msg">feat: join Amare Group as DR copywriter &amp; quality lead</span>
+<span class="hash">d1r3ct</span> <span class="msg">feat: first team lead role, amare group</span>
 <span class="hash">c0ffee7</span> <span class="msg">refactor: campaigns/ -&gt; pipelines/ (breaking change, worth it)</span>
 <span class="hash">b1gp1v0</span> <span class="msg">fix: stop calling it a career change, call it a schema migration</span>
-<span class="hash">7yrs4go</span> <span class="msg">init: seven years of agency + B2B SaaS copywriting</span></div>
+<span class="hash">8yrs4go</span> <span class="msg">init: eight years of agency + B2B SaaS copywriting</span></div>
       </div>
     </div>
     <div class="side-card">
       <h3><span class="w-only">Scoreboard</span><span class="d-only">status --now</span></h3>
       <ul>
-        <li><span class="k">certified</span>DataCamp Associate Data Engineer, September 2026</li>
-        <li><span class="k">ftw foundation</span>Batch 12, data engineering track, exam day October 17</li>
-        <li><span class="k">aws re/start</span>Batch 29 (PHMAN29), 43 labs, 72 knowledge checks at 100%</li>
-        <li><span class="k">datacamp</span>99 courses, 7 career tracks, 340k XP, ranked 2nd in class on XP</li>
+        <li><span class="k">aws</span>Certified Cloud Practitioner, December 2026</li>
+        <li><span class="k">databricks</span>Certified Data Engineer Associate, November 2026</li>
+        <li><span class="k">ftw foundation</span>Batch 12 graduate, led capstone team Buildabida</li>
+        <li><span class="k">aws re/start</span>Batch 29 (PHMAN29) graduate, 43 labs, 72 knowledge checks at 100%</li>
+        <li><span class="k">datacamp</span>Associate Data Engineer, September 2026. 99 courses, 340k XP, 2nd in class on XP</li>
       </ul>
     </div>
   </div>
@@ -1040,11 +1059,11 @@ html{scroll-behavior:smooth;}
       <article class="proj">
         <h3>ftw_de_journal/</h3>
         <p>One session, one entry, one commit. What actually happened on FTW Saturdays, written the same week it happened. The LinkedIn version is the polished one.</p>
-        <div class="meta"><span class="chip status">[WEEKLY]</span><span class="chip">Git</span><span class="chip">Databricks</span><a class="card-link" href="https://github.com/czekinah/ftw-de-journal" target="_blank" rel="noopener">Read the entries</a></div>
+        <div class="meta"><span class="chip status">[COMPLETE]</span><span class="chip">Git</span><span class="chip">Databricks</span><a class="card-link" href="https://github.com/czekinah/ftw-de-journal" target="_blank" rel="noopener">Read the entries</a></div>
         <div class="pipe-overlay d-only"><svg viewBox="0 0 320 44"><path class="pipe-flow" d="M58 22 H 128 M 192 22 H 262"/><rect class="pipe-node" x="10" y="8" width="52" height="28" rx="6"/><rect class="pipe-node" x="132" y="8" width="60" height="28" rx="6"/><rect class="pipe-node" x="258" y="8" width="52" height="28" rx="6"/><text class="pipe-txt" x="22" y="26">init</text><text class="pipe-txt" x="136" y="26">commit</text><text class="pipe-txt" x="270" y="26">push</text></svg></div>
       </article>
     </div>
-    <p class="bench"><b>on the bench:</b> campaign_metrics_warehouse (seven years of my own campaign results as a star schema, designing) &middot; sql_scratching_post (one query drill a day)</p>
+    <p class="bench"><b>on the bench:</b> campaign_metrics_warehouse (eight years of my own campaign results as a star schema, designing) &middot; sql_scratching_post (one query drill a day)</p>
   </div>
   <a class="next-stop" href="#stop-6">next stop <span class="arr">&darr;</span> side quests</a>
 </section>
@@ -1097,7 +1116,7 @@ html{scroll-behavior:smooth;}
       <details class="quest" data-quest="gaming">
         <summary>
           <span class="q-ico" aria-hidden="true">&#127918;</span>
-          <span class="q-text"><span class="q-title">Play with two gaming communities</span><span class="q-sub">Gamer Girls Philippines &middot; Girls Who Games</span></span>
+          <span class="q-text"><span class="q-title">Found my people in two gaming communities</span><span class="q-sub">Gamer Girls Philippines &middot; Girls Who Games</span></span>
           <span class="q-state">new</span>
         </summary>
         <div class="q-body">
@@ -1125,8 +1144,8 @@ html{scroll-behavior:smooth;}
       <h3 style="font-size:22px;margin-bottom:4px;"><span class="w-only">Outside of work you can find me</span><span class="d-only">// outside_of_work.log</span></h3>
       <ul class="offwork">
         <li><span class="k">playing</span>with Gamer Girls Philippines and Girls Who Games</li>
-        <li><span class="k">writing</span>one FTW journal post a week, on LinkedIn and on GitHub</li>
-        <li><span class="k">reading</span>Databricks docs, and the exam guide, again</li>
+        <li><span class="k">writing</span>LinkedIn posts about where copy meets data</li>
+        <li><span class="k">reading</span>Databricks and AWS docs, now with no exam date attached</li>
         <li><span class="k">quoting</span>"Because people don't have wings, we look for ways to fly." (Haikyuu, my favorite line)</li>
         <li><span class="k">home with</span>a trophy cat who inspects every commit</li>
       </ul>
@@ -1143,7 +1162,7 @@ html{scroll-behavior:smooth;}
   <p class="section-note"><span class="w-only">Flip the switch up top and watch half of these wake up.</span><span class="d-only">// the dimmed tiles are not gone. they are napping.</span></p>
   <div class="bento">
     <div class="tile bridge">
-      <span class="t-name w-only">"I built structures for stories for seven years. Rows and columns are just stricter paragraphs."</span>
+      <span class="t-name w-only">"I built structures for stories for eight years. Rows and columns are just stricter paragraphs."</span>
       <span class="t-name d-only">// writers make good engineers: we have been normalizing messy inputs into clean, consistent outputs all along</span>
       <span class="t-sub">the bridge, in one line</span>
     </div>
@@ -1175,7 +1194,7 @@ html{scroll-behavior:smooth;}
     <div class="tile t-data">
       <svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18 a5 5 0 1 1 1-9.9 A6 6 0 0 1 19.5 10 A4 4 0 0 1 18 18 Z" fill="none" stroke="var(--pop)" stroke-width="2.2" stroke-linejoin="round"/></svg>
       <span class="zzz" aria-hidden="true">zzz</span>
-      <span class="t-name">AWS Cloud</span><span class="t-sub">re/Start trainee, hands on</span>
+      <span class="t-name">AWS Cloud</span><span class="t-sub">certified cloud practitioner</span>
     </div>
     <div class="tile t-write">
       <svg class="t-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2.5" fill="none" stroke="var(--accent)" stroke-width="2.2"/><path d="M8 8 h8 M8 12 h8 M8 16 h5" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg>
@@ -1217,7 +1236,7 @@ html{scroll-behavior:smooth;}
         <p class="treats">treats served: <span id="treatCount">0</span></p>
       </div>
       <div class="bars">
-        <div class="bar-row"><span class="b-lbl">coffee_today</span><div class="bar-track"><div class="bar-fill" data-w="62"></div></div><span class="b-val">3.5 cups</span></div>
+        <div class="bar-row"><span class="b-lbl">coffee_today</span><div class="bar-track"><div class="bar-fill" data-w="2"></div></div><span class="b-val">0 cups</span></div>
         <div class="bar-row"><span class="b-lbl">words_written</span><div class="bar-track"><div class="bar-fill" data-w="81"></div></div><span class="b-val">2,400</span></div>
         <div class="bar-row"><span class="b-lbl">queries_run</span><div class="bar-track"><div class="bar-fill" data-w="38"></div></div><span class="b-val">17</span></div>
         <div class="bar-row"><span class="b-lbl">purr_level</span><div class="bar-track"><div class="bar-fill" id="purrBar" data-w="58"></div></div><span class="b-val" id="purrVal">58%</span></div>
@@ -1293,7 +1312,7 @@ html{scroll-behavior:smooth;}
       <div>
         <h2 class="w-only" style="font-size:clamp(28px,3.6vw,40px);">Let's make something with claws.</h2>
         <h2 class="d-only" style="font-size:clamp(22px,3vw,32px);">./say_hi --channel=any</h2>
-        <p class="section-note"><span class="w-only">For campaigns, content, data work, or a chat about the writer-to-data plot twist. Open to freelance, collaborations and interesting problems.</span><span class="d-only">// recruiter-friendly. cat-approved. responds faster than a cold pipeline.</span></p>
+        <p class="section-note"><span class="w-only">Hiring for copy, data, or a bit of both? Want to ask about the switch? Send me a message. Open to freelance, collaborations and interesting problems.</span><span class="d-only">// recruiter-friendly. cat-approved. responds faster than a cold pipeline.</span></p>
       </div>
       <div class="foot-links">
         <a class="btn" href="https://www.linkedin.com/in/czekinah/" target="_blank" rel="noopener">LinkedIn</a>
@@ -1303,7 +1322,7 @@ html{scroll-behavior:smooth;}
       </div>
     </div>
     <p class="made-with"><span class="w-only">Made with strawberry milkshake, one trophy cat, and too many open tabs.</span><span class="d-only">// built by hand. one html file. no frameworks, no tracking, no cookies.</span></p>
-    <p class="foot-note"><span class="w-only">&copy; 2026 Czekinah Tolentino. One life, two render modes.</span><span class="d-only">&copy; 2026 czekinah tolentino // one life, two render modes // uptime: 7 years and counting</span></p>
+    <p class="foot-note"><span class="w-only">&copy; 2026 Czekinah Tolentino. One life, two render modes.</span><span class="d-only">&copy; 2026 czekinah tolentino // one life, two render modes // uptime: 8 years and counting</span></p>
     <div class="paw-steps" aria-hidden="true">&#128062; &#128062; &#128062;</div>
   </div>
 </footer>
@@ -1314,26 +1333,27 @@ html{scroll-behavior:smooth;}
     <span class="eyebrow w-only">recruiter mode</span>
     <span class="eyebrow d-only">$ cat tldr.txt</span>
     <h2 id="tldrTitle">Czekinah Tolentino</h2>
-    <p class="sub">Direct Response Copywriter &amp; Quality Lead, Amare Group Inc. &middot; Data engineer in training &middot; Metro Manila, remote</p>
-    <p style="max-width:none;font-size:15px;">Seven years of copy for pharma, FMCG, a bank and a B2B AI company. Now writing direct response ads and running the copy quality gate for two e-commerce brands, while training as a data engineer through FTW Foundation and AWS re/Start.</p>
+    <p class="sub">Direct Response Copywriter &amp; Quality Lead, Amare Group Inc. &middot; AWS &amp; Databricks certified &middot; Metro Manila, remote</p>
+    <p style="max-width:none;font-size:15px;">Eight years of copy for pharma, FMCG, a bank and a B2B AI company. Now leading copy for two e-commerce brands in my first team lead role. Graduated FTW Foundation and AWS re/Start in 2026, and certified on Databricks and AWS.</p>
     <div class="nums">
       <div><b>291%</b><span>peak sales growth, Pharex (Xiklab)</span></div>
       <div><b>884%</b><span>reach vs KPI, Anti-Ngalay</span></div>
       <div><b>#1</b><span>Google ranking, RiteMed</span></div>
-      <div><b>7+ yrs</b><span>Ogilvy, Xiklab, Straker</span></div>
+      <div><b>8 yrs</b><span>in copy: Xiklab, Ogilvy, Straker, Amare</span></div>
     </div>
     <div class="grid2">
       <div>
         <h3>Now</h3>
         <ul>
-          <li>Amare Group Inc. (Zenith, Luxi), since Jul 2026: ad scripts, hooks, landing pages, Klaviyo email, in Taglish. Reviews all team copy before launch.</li>
-          <li>FTW Foundation Batch 12, data engineering, with Accenture</li>
-          <li>AWS re/Start Batch 29: 43 labs, 72 checks at 100%</li>
+          <li>Amare Group Inc. (Zenith, Luxi), since Jul 2026: first team lead role. Leads a team of writers on ad scripts, landing pages and Klaviyo email, and reviews all copy before launch.</li>
+          <li>FTW Foundation Batch 12 graduate, data engineering, with Accenture</li>
+          <li>AWS re/Start Batch 29 graduate: 43 labs, 72 checks at 100%</li>
         </ul>
         <h3>Credentials</h3>
         <ul>
+          <li>AWS Certified Cloud Practitioner (Dec 2026)</li>
+          <li>Databricks Certified Data Engineer Associate (Nov 2026)</li>
           <li>DataCamp Associate Data Engineer (Sep 2026), 99 courses</li>
-          <li>Databricks Data Engineer Associate: exam Oct 17, 2026</li>
           <li>Young Lions 2022, Young Spikes 2024 (Ogilvy)</li>
         </ul>
       </div>
@@ -1609,12 +1629,12 @@ function tprint(txt,cls){
 }
 var CMDS={
   "help":function(){tprint("available commands:\n  cat projects.txt   whoami   skills\n  contact   meow   sudo make coffee   clear","t-hint");},
-  "cat projects.txt":function(){tprint("[SHIPPED]    aws_restart_labs        43 aws re/start labs, 7 written up in full\n[WEEKLY]     ftw_de_journal          one session, one entry, one commit\n[BUILDING]   herding_the_data        python+pandas ETL, cat shelter insights\n[DESIGNING]  campaign_metrics_wh     star schema of 7 yrs of campaign results\n[DAILY]      sql_scratching_post     query practice log");},
-  "whoami":function(){tprint("czekinah tolentino\ncopywriter (7+ yrs) x data engineer in training\naws re/start + ftw foundation. philippines.");},
+  "cat projects.txt":function(){tprint("[SHIPPED]    aws_restart_labs        43 aws re/start labs, 7 written up in full\n[COMPLETE]   ftw_de_journal          one session, one entry, one commit\n[BUILDING]   herding_the_data        python+pandas ETL, cat shelter insights\n[DESIGNING]  campaign_metrics_wh     star schema of 8 yrs of campaign results\n[DAILY]      sql_scratching_post     query practice log");},
+  "whoami":function(){tprint("czekinah tolentino\ncopywriter (8+ yrs) x certified data engineer\naws certified cloud practitioner + databricks de associate. philippines.");},
   "skills":function(){tprint("writing: campaigns, brand voice, seo, content strategy\ndata:    python, sql, aws cloud, etl fundamentals");},
   "contact":function(){tprint("linkedin  -> linkedin.com/in/czekinah\nbehance   -> behance.net/czekinah\ngithub    -> github.com/czekinah");},
   "meow":function(){tprint(" /\\_/\\\n( o.o )  meow received.\n > ^ <   escalating to purr department.");},
-  "sudo make coffee":function(){tprint("permission granted. brewing... done.\ncoffee_today incremented by 1.");},
+  "sudo make coffee":function(){tprint("permission denied. this household runs on water and cat cuddles.\ncoffee_today: still 0.");},
   "clear":function(){termBody.innerHTML="";}
 };
 if(termIn){
@@ -1790,7 +1810,7 @@ if(termIn){termIn.addEventListener("keydown",function(e){if(e.key==="Enter"&&ter
 
 /* ---------- v2: terminal knows the new trail ---------- */
 CMDS["help"]=function(){tprint("available commands:\n  whoami   stops   ls projects/   quests   skills\n  contact   tldr   meow   sudo make coffee   clear","t-hint");};
-CMDS["whoami"]=function(){tprint("czekinah tolentino\ndirect response copywriter & quality lead @ amare group (zenith, luxi)\ncopywriter for 7+ yrs (ogilvy, xiklab, straker)\ndata engineer in training: ftw foundation b12 + aws re/start b29\ndatacamp associate data engineer, certified sep 2026. metro manila.");};
+CMDS["whoami"]=function(){tprint("czekinah tolentino\ndirect response copywriter & quality lead @ amare group (zenith, luxi)\ncopywriter for 8+ yrs (ogilvy, xiklab, straker)\naws certified cloud practitioner (dec 2026)\ndatabricks certified data engineer associate (nov 2026)\nftw foundation b12 + aws re/start b29 graduate. metro manila.");};
 CMDS["stops"]=function(){tprint("01  2017       panahon tv, the weather newsroom\n02  2018-2024  xiklab digital, then ogilvy\n03  2024-2026  straker, b2b ai, 120+ languages\n04  2026-now   amare group, direct response + quality gate\n05  2026-now   ftw foundation + aws re/start + datacamp\n06  side quests: rotaract, a podcast, two gaming guilds, red cross");};
 CMDS["ls projects/"]=function(){tprint("[SHIPPED]      road_to_purr_fection      databricks de associate reviewer, 91 questions\n[IN REVIEW]    instacart_pipeline        bronze -> silver -> gold on databricks\n[PRESENTED]    chinook_dimensional_model star schema, defended in class\n[IN PROGRESS]  nyc_mobility_dbt          first dbt run, green\n[SHIPPED]      aws_restart_labs          43 labs, 7 write-ups\n[WEEKLY]       ftw_de_journal            one session, one entry, one commit");};
 CMDS["cat projects.txt"]=CMDS["ls projects/"];
@@ -1828,5 +1848,106 @@ if(rmodal){
 })();
 </script>
 
+
+<script>
+/* lofi player: generated live with Web Audio, no files, no tracking */
+(function(){
+  var btn=document.getElementById("lofiBtn"),lbl=document.getElementById("lofiLbl");
+  if(!btn)return;
+  var AC=window.AudioContext||window.webkitAudioContext; if(!AC){btn.style.display="none";return;}
+  var ctx=null,master,fx,noiseBuf,crackle,timer=null,on=false,step=0,nextT=0;
+  var BPM=72,SPB=60/BPM,S16=SPB/4;
+  var mtof=function(m){return 440*Math.pow(2,(m-69)/12);};
+  /* Dm9, G13, Cmaj9, Am9 */
+  var CH=[[50,53,57,60,64],[43,53,57,59,64],[48,52,55,59,62],[45,55,60,64,67]];
+  var BASS=[38,43,36,45];
+  var SCALE=[72,74,76,79,81,84];
+  function setup(){
+    ctx=new AC();
+    master=ctx.createGain(); master.gain.value=0;
+    fx=ctx.createBiquadFilter(); fx.type="lowpass"; fx.frequency.value=2200; fx.Q.value=.4;
+    fx.connect(master); master.connect(ctx.destination);
+    var n=ctx.sampleRate*2; noiseBuf=ctx.createBuffer(1,n,ctx.sampleRate);
+    var d=noiseBuf.getChannelData(0); for(var i=0;i<n;i++)d[i]=Math.random()*2-1;
+    /* vinyl crackle: soft hiss plus sparse pops */
+    var cb=ctx.createBuffer(1,ctx.sampleRate*4,ctx.sampleRate),cd=cb.getChannelData(0);
+    for(var j=0;j<cd.length;j++){cd[j]=(Math.random()*2-1)*.012; if(Math.random()<.0004)cd[j]+=(Math.random()*2-1)*.5;}
+    crackle=ctx.createBufferSource(); crackle.buffer=cb; crackle.loop=true;
+    var cf=ctx.createBiquadFilter(); cf.type="bandpass"; cf.frequency.value=3000; cf.Q.value=.6;
+    var cg=ctx.createGain(); cg.gain.value=.5;
+    crackle.connect(cf); cf.connect(cg); cg.connect(master); crackle.start();
+  }
+  function keys(m,t,dur,vel){
+    var o=ctx.createOscillator(),o2=ctx.createOscillator(),g=ctx.createGain();
+    o.type="sine"; o2.type="triangle";
+    var f=mtof(m)*(1+(Math.random()-.5)*.003);
+    o.frequency.value=f; o2.frequency.value=f*2;
+    var g2=ctx.createGain(); g2.gain.value=.12;
+    o.connect(g); o2.connect(g2); g2.connect(g); g.connect(fx);
+    g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(vel,t+.02);
+    g.gain.exponentialRampToValueAtTime(.0008,t+dur);
+    o.start(t); o2.start(t); o.stop(t+dur+.05); o2.stop(t+dur+.05);
+  }
+  function bass(m,t,dur){
+    var o=ctx.createOscillator(),g=ctx.createGain(); o.type="sine"; o.frequency.value=mtof(m);
+    o.connect(g); g.connect(fx);
+    g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(.2,t+.03); g.gain.exponentialRampToValueAtTime(.001,t+dur);
+    o.start(t); o.stop(t+dur+.05);
+  }
+  function kick(t){
+    var o=ctx.createOscillator(),g=ctx.createGain(); o.frequency.setValueAtTime(120,t); o.frequency.exponentialRampToValueAtTime(42,t+.18);
+    o.connect(g); g.connect(master); g.gain.setValueAtTime(.42,t); g.gain.exponentialRampToValueAtTime(.001,t+.32);
+    o.start(t); o.stop(t+.35);
+  }
+  function noise(t,type,freq,vol,len){
+    var src=ctx.createBufferSource(); src.buffer=noiseBuf;
+    var f=ctx.createBiquadFilter(); f.type=type; f.frequency.value=freq;
+    var g=ctx.createGain(); src.connect(f); f.connect(g); g.connect(fx);
+    g.gain.setValueAtTime(vol,t); g.gain.exponentialRampToValueAtTime(.001,t+len);
+    src.start(t,Math.random()); src.stop(t+len+.02);
+  }
+  function schedule(i,t){
+    var bar=Math.floor(i/16)%4,s=i%16;
+    var swing=(s%2===1)?S16*.33:0; t+=swing;
+    if(s===0){CH[bar].forEach(function(m,k){keys(m,t+k*.018,SPB*3.6,.055);}); bass(BASS[bar],t,SPB*1.6);}
+    if(s===10){bass(BASS[bar]+(bar===1?2:0),t,SPB*1.2);}
+    if(s===8&&Math.random()<.5){CH[bar].slice(1,4).forEach(function(m){keys(m+12,t,SPB*1.5,.025);});}
+    if(s===0||s===7||(s===10&&Math.random()<.4))kick(t);
+    if(s===4||s===12)noise(t,"bandpass",1700,.16,.16);
+    if(s%2===0)noise(t,"highpass",7000,s%4===0?.035:.02,.05);
+    if((s===6||s===14)&&Math.random()<.28){keys(SCALE[Math.floor(Math.random()*SCALE.length)],t,SPB*1.4,.03);}
+  }
+  function tick(){
+    while(nextT<ctx.currentTime+.25){schedule(step,nextT);step++;nextT+=S16;}
+  }
+  function start(){
+    if(!ctx)setup();
+    ctx.resume();
+    nextT=ctx.currentTime+.08; step=0;
+    master.gain.cancelScheduledValues(ctx.currentTime);
+    master.gain.setValueAtTime(master.gain.value,ctx.currentTime);
+    master.gain.linearRampToValueAtTime(.55,ctx.currentTime+1.5);
+    timer=setInterval(tick,60); tick();
+  }
+  function stop(){
+    if(!ctx)return;
+    master.gain.cancelScheduledValues(ctx.currentTime);
+    master.gain.setValueAtTime(master.gain.value,ctx.currentTime);
+    master.gain.linearRampToValueAtTime(0,ctx.currentTime+.6);
+    clearInterval(timer); timer=null;
+    setTimeout(function(){if(!on&&ctx)ctx.suspend();},700);
+  }
+  btn.addEventListener("click",function(){
+    on=!on; btn.setAttribute("aria-pressed",on?"true":"false");
+    lbl.textContent=on?"lofi: on":"lofi: off";
+    if(on)start();else stop();
+  });
+  document.addEventListener("visibilitychange",function(){
+    if(!on||!ctx)return;
+    if(document.hidden){clearInterval(timer);timer=null;ctx.suspend();}
+    else{ctx.resume().then(function(){nextT=ctx.currentTime+.08;if(!timer)timer=setInterval(tick,60);});}
+  });
+})();
+</script>
 </body>
 </html>
