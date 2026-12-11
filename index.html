@@ -601,6 +601,23 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
 @keyframes lofiEq{from{height:3px;}to{height:10px;}}
 @media (prefers-reduced-motion:reduce){#lofiBtn .eq i{animation:none !important;height:6px !important;}}
 @media (max-width:900px){#lofiLbl{display:none;}#lofiBtn{position:fixed;right:12px;bottom:16px;padding:9px 11px;gap:0;}}
+
+/* ============ work covers, archive strip, badges ============ */
+.proj-cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:2px solid var(--ink);border-radius:14px;margin:0 0 16px;background:var(--bg-alt);}
+body[data-mode="data"] .proj-cover{border:1px solid var(--line);border-radius:8px;}
+.proj-cover.txt{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px;padding:22px;background:linear-gradient(135deg,#FFE3F1,#FFF4D6);}
+.proj-cover.txt b{font-family:var(--font-display);font-size:30px;line-height:1.05;color:var(--accent-deep);}
+.proj-cover.txt span{font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;color:var(--ink-soft);text-transform:uppercase;}
+.archive{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px;}
+.archive a{display:block;text-decoration:none;color:var(--ink);font-size:13.5px;font-weight:700;}
+.archive img{display:block;width:100%;aspect-ratio:808/632;object-fit:cover;border:2px solid var(--ink);border-radius:12px;margin-bottom:6px;transition:transform .15s ease;}
+.archive a:hover img{transform:translate(-2px,-2px) rotate(-.6deg);}
+.badge-row{display:flex;gap:14px;align-items:center;margin-top:16px;padding-top:14px;border-top:2px dashed var(--line);}
+.badge-row a{display:block;}
+.badge-row img{display:block;height:92px;width:auto;transition:transform .15s ease;}
+.badge-row a:hover img{transform:translateY(-3px) rotate(-3deg);}
+.badge-row small{font-size:12px;color:var(--ink-soft);font-family:var(--font-mono);}
+@media (max-width:700px){.archive{grid-template-columns:1fr 1fr;}}
 </style>
 
 </head>
@@ -899,30 +916,39 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
     <div class="proj-grid w-only">
       <article class="proj">
         <svg class="paw-swipe" viewBox="0 0 96 96" aria-hidden="true"><g fill="#FF69B4" stroke="#43223B" stroke-width="3"><ellipse cx="30" cy="22" rx="9" ry="12"/><ellipse cx="56" cy="16" rx="9" ry="12"/><ellipse cx="78" cy="26" rx="8" ry="11"/><path d="M28 52 C 30 36 72 30 82 46 C 92 62 78 78 58 74 C 40 70 26 68 28 52 Z"/></g></svg>
+        <div class="proj-cover txt" aria-hidden="true"><b>Biogesic<br>Dual Ribbons</b><span>TVC &middot; digital &middot; social</span></div>
         <h3>Biogesic: Project Dual Ribbons</h3>
         <p>National campaign work with John Lloyd Cruz for the Philippines' most trusted paracetamol brand. Warm, human, everywhere.</p>
-        <div class="meta"><span class="chip pink">Advertising</span><span class="chip">Campaign copy</span><a class="card-link" href="https://www.behance.net/czekinah" target="_blank" rel="noopener">View on Behance</a></div>
+        <div class="meta"><span class="chip pink">Advertising</span><span class="chip">Campaign copy</span><a class="card-link" href="https://www.behance.net/gallery/162138929/Biogesic-Project-Dual-Ribbons-with-John-Lloyd-Cruz" target="_blank" rel="noopener">View on Behance</a></div>
       </article>
       <article class="proj">
         <svg class="paw-swipe" viewBox="0 0 96 96" aria-hidden="true"><g fill="#A98BFF" stroke="#43223B" stroke-width="3"><ellipse cx="30" cy="22" rx="9" ry="12"/><ellipse cx="56" cy="16" rx="9" ry="12"/><ellipse cx="78" cy="26" rx="8" ry="11"/><path d="M28 52 C 30 36 72 30 82 46 C 92 62 78 78 58 74 C 40 70 26 68 28 52 Z"/></g></svg>
+        <img class="proj-cover" src="https://mir-s3-cdn-cf.behance.net/projects/808/12ed1e162066073.Y3JvcCwxMDc0LDg0MCwwLDExNg.png" alt="Neozep Passionserye campaign post" loading="lazy">
         <h3>Neozep: Passionserye</h3>
         <p>Serye-style campaign content with Anne Curtis. Kilig plus sniffles, written to binge like a teleserye.</p>
-        <div class="meta"><span class="chip pink">Social</span><span class="chip">Storytelling</span><a class="card-link" href="https://www.behance.net/czekinah" target="_blank" rel="noopener">View on Behance</a></div>
+        <div class="meta"><span class="chip pink">Social</span><span class="chip">Storytelling</span><a class="card-link" href="https://www.behance.net/gallery/162066073/Neozeps-Passionserye-with-Anne-Curtis" target="_blank" rel="noopener">View on Behance</a></div>
       </article>
       <article class="proj">
         <svg class="paw-swipe" viewBox="0 0 96 96" aria-hidden="true"><g fill="#FFC61A" stroke="#43223B" stroke-width="3"><ellipse cx="30" cy="22" rx="9" ry="12"/><ellipse cx="56" cy="16" rx="9" ry="12"/><ellipse cx="78" cy="26" rx="8" ry="11"/><path d="M28 52 C 30 36 72 30 82 46 C 92 62 78 78 58 74 C 40 70 26 68 28 52 Z"/></g></svg>
+        <img class="proj-cover" src="https://mir-s3-cdn-cf.behance.net/projects/808/b8c7f4108819835.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Pharex B-Complex Anti-Ngalay campaign case study cover" loading="lazy">
         <h3>Pharex B-Complex: Anti-Ngalay</h3>
         <p>Taking everyday ngalay and turning it into a campaign idea Filipinos instantly recognized as their own.</p>
-        <div class="meta"><span class="chip pink">Advertising</span><span class="chip gold">Concept</span><a class="card-link" href="https://www.behance.net/czekinah" target="_blank" rel="noopener">View on Behance</a></div>
+        <div class="meta"><span class="chip pink">Advertising</span><span class="chip gold">Concept</span><a class="card-link" href="https://www.behance.net/gallery/108819835/Anti-Ngalay-Campaign-with-Pharex-B-Complex" target="_blank" rel="noopener">View on Behance</a></div>
       </article>
       <article class="proj">
         <svg class="paw-swipe" viewBox="0 0 96 96" aria-hidden="true"><g fill="#FF69B4" stroke="#43223B" stroke-width="3"><ellipse cx="30" cy="22" rx="9" ry="12"/><ellipse cx="56" cy="16" rx="9" ry="12"/><ellipse cx="78" cy="26" rx="8" ry="11"/><path d="M28 52 C 30 36 72 30 82 46 C 92 62 78 78 58 74 C 40 70 26 68 28 52 Z"/></g></svg>
+        <img class="proj-cover" src="https://mir-s3-cdn-cf.behance.net/projects/808/ac661d99391375.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Search ads project cover" loading="lazy">
         <h3>Search Ads That Rank</h3>
         <p>SEO and search ad copy tuned line by line until Google agreed: number one rankings for client keywords.</p>
-        <div class="meta"><span class="chip pink">SEO</span><span class="chip">Performance</span><a class="card-link" href="https://www.behance.net/czekinah" target="_blank" rel="noopener">View on Behance</a></div>
+        <div class="meta"><span class="chip pink">SEO</span><span class="chip">Performance</span><a class="card-link" href="https://www.behance.net/gallery/99391375/%28SEO%29-Search-Ads" target="_blank" rel="noopener">View on Behance</a></div>
       </article>
     </div>
-    <p class="see-all w-only">Plus Ricola, Orocan, Unilab work and more: <a href="https://www.behance.net/czekinah" target="_blank" rel="noopener">all 12 projects live on Behance</a>.</p>
+    <p class="see-all w-only">More from the archive: <a href="https://www.behance.net/czekinah" target="_blank" rel="noopener">all 48 projects live on Behance</a>.</p>
+    <div class="archive w-only">
+      <a href="https://www.behance.net/gallery/89364407/Calamitips" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/09a64a89364407.Y3JvcCw4OTQsNzAwLDUzLDA.png" alt="Calamitips segment title card" loading="lazy">Calamitips, Panahon TV</a>
+      <a href="https://www.behance.net/gallery/99513351/Say-Ritemed-Campaign" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/2652cd99513351.Y3JvcCw4MDgsNjMyLDAsMA.png" alt="Say RiteMed campaign cover" loading="lazy">Say RiteMed campaign</a>
+      <a href="https://www.behance.net/gallery/90002843/Ricola" target="_blank" rel="noopener"><img src="https://mir-s3-cdn-cf.behance.net/projects/808/44436390002843.Y3JvcCwxMjQ2LDk3NSwzNzYsNzQ.png" alt="Ricola Instagram content calendar cover" loading="lazy">Ricola content calendar</a>
+    </div>
     </div>
     <a class="next-stop" href="#stop-3">next stop <span class="arr">&darr;</span> the SaaS years</a>
   </div>
@@ -1031,6 +1057,11 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
         <li><span class="k">aws re/start</span>Batch 29 (PHMAN29) graduate, 43 labs, 72 knowledge checks at 100%</li>
         <li><span class="k">datacamp</span>Associate Data Engineer, September 2026. 99 courses, 340k XP, 2nd in class on XP</li>
       </ul>
+      <div class="badge-row">
+        <a href="https://aws.amazon.com/verification" target="_blank" rel="noopener" title="AWS Certified Cloud Practitioner. Validation number 6032ee593de4414388285f99cb65c95a"><img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner badge" loading="lazy"></a>
+        <a href="https://credentials.databricks.com/3008a405-155f-4886-aedb-e3615cea8588" target="_blank" rel="noopener" title="Verify my Databricks credential"><img src="https://templates.images.credential.net/17613128948123067507712718351377.png" alt="Databricks Certified Data Engineer Associate badge" loading="lazy"></a>
+        <small>tap a badge<br>to verify it</small>
+      </div>
     </div>
   </div>
 
