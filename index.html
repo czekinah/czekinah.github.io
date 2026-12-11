@@ -600,6 +600,7 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
 #lofiBtn[aria-pressed="true"] .eq i:nth-child(3){animation-delay:.6s;}
 @keyframes lofiEq{from{height:3px;}to{height:10px;}}
 @media (prefers-reduced-motion:reduce){#lofiBtn .eq i{animation:none !important;height:6px !important;}}
+@media (max-width:900px){#lofiLbl{display:none;}#lofiBtn{position:fixed;right:12px;bottom:16px;padding:9px 11px;gap:0;}}
 </style>
 
 </head>
@@ -681,13 +682,14 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
 <header class="hero wrap" id="top">
   <div class="hero-grid">
     <div>
-      <span class="eyebrow w-only">the purr-folio of Czekinah Tolentino</span>
+      <span class="eyebrow w-only">welcome to my career journey</span>
       <span class="eyebrow d-only">~/czekinah/purr-folio $ whoami</span>
 
       <h1 class="w-only">Czekinah writes<span class="dot">.</span></h1>
       <h1 class="d-only" aria-label="SELECT * FROM czekinah;"><span id="typed">SELECT * FROM czekinah;</span><span class="type-caret" aria-hidden="true"></span></h1>
 
-      <p class="hero-tag w-only">Copywriter for eight years. Certified data engineer since this year. I write ads that sell for Filipino brands, and now I can build the <span class="hl">pipelines behind the numbers</span> too. This page is my journal of how I got here. Scroll, and the cat walks it with you.</p>
+      <p class="hero-tag w-only">Hi there, I&#39;m Kinah! Not sure how you found this page, but I&#39;m really glad you did.</p>
+      <p class="hero-tag w-only">I&#39;ve written ads for Filipino brands for eight years. This year, I also got certified to build the <span class="hl">pipelines behind the numbers</span>. Scroll, and the cat will walk you through it.</p>
       <p class="hero-tag d-only">Copywriter by trade, certified data engineer by plot twist. Eight years of <span class="hl">messy real-world inputs</span>. Now building the systems that clean them. Scroll, and the cat walks the trail with you.</p>
 
       <div class="now-strip" aria-label="Right now">
@@ -810,7 +812,9 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
   <h2 class="d-only">origin/ (intern, panahon_tv)</h2>
   <div class="stop-grid">
     <div>
-      <p class="lead">My first newsroom was inside PAGASA, at Panahon TV. I was a production intern for four months. I pitched Calamitips, a segment of small disaster tips people could actually use. I wrote about jeepney modernization and who pays for it. I helped make Pasan, a mental health documentary that got a film festival nomination. The lesson I still work by: write fast, keep it clear, and write for people who are busy.</p>
+      <p class="lead">My first newsroom was inside PAGASA, at Panahon TV. I was a production intern for four months.</p>
+      <p class="lead">I pitched Calamitips, a segment of small disaster tips people could actually use. I wrote about jeepney modernization and who pays for it. I also helped make Pasan, a mental health documentary that got a film festival nomination.</p>
+      <p class="lead">The lesson I still work by: write fast, keep it clear, and write for busy people.</p>
       <ul class="facts">
         <li><b>Calamitips</b>, a disaster risk reduction segment I pitched and developed</li>
         <li><b>The E-Jeepney Challenge</b>, an article on PUV modernization and who pays for it</li>
@@ -838,7 +842,10 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
     <h2 class="d-only">agency/ (two shops, six years)</h2>
     <div class="stop-grid">
       <div>
-        <p class="lead">Six years, two agencies. At Xiklab Digital, the biggest Filipino digital agency at the time, I wrote for pharma, a bank, snacks and real estate. My RiteMed articles took ritemed.com.ph to number one for moms in the Philippines. My Pharex campaigns grew sales 291% year on year at the peak. Anti-Ngalay, built on a word every Filipino already says, hit 884% of its reach target and made the PANATA shortlist. Then Ogilvy, where my words went on TV and radio for Biogesic, Neozep Forte and Lady&#39;s Choice. I wrote Neozep&#39;s first green-score radio ads, and Ogilvy sent me to Young Lions in 2022 and Young Spikes in 2024.</p>
+        <p class="lead">Six years, two agencies.</p>
+        <p class="lead">At Xiklab Digital, the biggest Filipino digital agency at the time, I wrote for pharma, a bank, snacks and real estate. My RiteMed articles took ritemed.com.ph to number one for moms in the Philippines. My Pharex campaigns grew sales 291% year on year at the peak.</p>
+        <p class="lead">Anti-Ngalay, built on a word every Filipino already says, hit 884% of its reach target and made the PANATA shortlist.</p>
+        <p class="lead">Then came Ogilvy, where my words went on TV and radio for Biogesic, Neozep Forte and Lady&#39;s Choice. I wrote Neozep&#39;s first green-score radio ads, and Ogilvy sent me to Young Lions in 2022 and Young Spikes in 2024.</p>
         <ul class="facts">
           <li><b>RiteMed "Tamang Alaga"</b>: SEO articles, and radio spiels with Mike Enriquez on DZBB</li>
           <li><b>Pharex portfolio</b>: B Complex, E, Fortiplex, MediCS, Sorexidine, with sales up 291% at the peak</li>
@@ -929,7 +936,9 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
   <h2 class="d-only">saas/ (b2b, ai, 120 languages)</h2>
   <div class="stop-grid">
     <div>
-      <p class="lead">My first B2B job, and my first AI one. Straker checks AI translations for big companies in more than 120 languages. I owned the words: the website, the emails, the launches for Verify, SwiftBridge AI and AI Dubbing, and the campaign for IBM Think 2026. When the site needed a rebuild in one week, I wrote it in one week. I also built custom GPTs and Gemini Gems so the team&#39;s first drafts came faster and already sounded like us. Someone still had to edit them. That someone was me.</p>
+      <p class="lead">My first B2B job, and my first AI one. Straker checks AI translations for big companies in more than 120 languages.</p>
+      <p class="lead">I owned the words: the website, the emails, the launches for Verify, SwiftBridge AI and AI Dubbing, and the campaign for IBM Think 2026. When the site needed a rebuild in one week, I wrote it in one week.</p>
+      <p class="lead">I also built custom GPTs and Gemini Gems so the team&#39;s first drafts came faster and already sounded like us. Someone still had to edit them. That someone was me.</p>
       <ul class="facts">
         <li><b>Web and SEO</b>: pages built in Webflow with the designers in Figma, on-page SEO done by hand</li>
         <li><b>Email</b>: newsletters, promo sequences and nurture flows, with A/B tests on copy and layout</li>
@@ -958,7 +967,9 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
     <h2 class="d-only">now/ (direct_response, quality_gate)</h2>
     <div class="stop-grid">
       <div>
-        <p class="lead">I joined Amare Group Inc., the e-commerce company behind Zenith and Luxi, as Direct Response Copywriter and Quality Lead. It is my first time leading a team. I still write every day: hooks, video scripts, landing pages, emails and influencer briefs, mostly in Taglish, sometimes in Bisaya. Now I also review every script, page and brief before it ships, and when I change something, I write down why so my writers can see the reason. Each week we read hook rate, hold rate, CTR and CPA, and the next round of copy changes because of what they say.</p>
+        <p class="lead">I joined Amare Group Inc., the e-commerce company behind Zenith and Luxi, as Direct Response Copywriter and Quality Lead. It is my first time leading a team.</p>
+        <p class="lead">I still write every day: hooks, video scripts, landing pages, emails and influencer briefs, mostly in Taglish, sometimes in Bisaya.</p>
+        <p class="lead">I also review every script, page and brief before it ships. When I change something, I write down why, so my writers can see the reason. Each week we read the numbers, and the next round of copy changes because of what they say.</p>
         <ul class="facts">
           <li><b>Lead</b>: a team of writers, plus the offers, pricing and promos behind payday and double-digit sales</li>
           <li><b>Write</b>: ad scripts and hook stacks for UGC, influencer, customer interview and street interview formats, plus the social copy that runs with them</li>
@@ -994,7 +1005,9 @@ body[data-mode="data"] #lofiBtn{border:1px solid var(--accent);color:var(--accen
   <h2 class="d-only">schema migration: complete</h2>
   <div class="stop-grid">
     <div>
-      <p class="lead">Every campaign I wrote was a system underneath: audiences, angles, versions, results. I kept asking where the numbers lived, so I followed them into the databases, and I liked it there. In 2026 I took two scholarships at the same time. FTW Foundation Batch 12, with Accenture, on Saturdays: SQL, data modeling, Databricks and dbt. AWS re/Start Batch 29, through Edukasyon.ph, on Fridays: cloud, Linux and networking. By December I had graduated from both and passed three data and cloud exams. Same curiosity. Stricter syntax.</p>
+      <p class="lead">Every campaign I wrote was a system underneath: audiences, angles, versions, results. I kept asking where the numbers lived, so I followed them into the databases. I liked it there.</p>
+      <p class="lead">In 2026 I took two scholarships at the same time. Saturdays were for FTW Foundation Batch 12, with Accenture: SQL, data modeling, Databricks and dbt. Fridays were for AWS re/Start Batch 29, through Edukasyon.ph: cloud, Linux and networking.</p>
+      <p class="lead">By December I had graduated from both and passed three data and cloud exams. Same curiosity. Stricter syntax.</p>
       <div class="d-only">
         <div class="gitlog"><span class="cm">$ git log --oneline careers/czekinah</span>
 <span class="hash">c10ud99</span> <span class="ref">(HEAD -&gt; data-engineering)</span> <span class="msg">feat: aws cloud practitioner</span>
